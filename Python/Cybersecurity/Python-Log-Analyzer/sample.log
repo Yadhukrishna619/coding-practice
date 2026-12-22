@@ -1,0 +1,14 @@
+
+2026-12-22 09:00:01 INFO User admin logged in successfully
+2026-12-22 09:01:15 INFO System started successfully
+2026-12-22 09:02:30 WARNING High memory usage detected
+2026-12-22 09:03:10 ERROR Database connection failed
+2026-12-22 09:04:05 INFO User guest logged in successfully
+2026-12-22 09:05:12 WARNING Unusual login activity detected
+2026-12-22 09:06:20 ERROR Authentication service unavailable
+2026-12-22 09:07:01 WARNING FAILED LOGIN from 192.168.1.105
+2026-12-22 09:07:15 WARNING FAILED LOGIN from 192.168.1.105
+2026-12-22 09:07:30 WARNING FAILED LOGIN from 192.168.1.105
+2026-12-22 09:08:10 WARNING FAILED LOGIN from 192.168.1.110
+2026-12-22 09:09:00 INFO Backup completed successfully
+2026-12-22 09:10:15 ERROR File access denied
